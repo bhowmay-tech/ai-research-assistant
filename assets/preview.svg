@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050609"/>
+      <stop offset="55%" stop-color="#0b1018"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#8cb3d9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8cb3d9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="364" rx="16" fill="none" stroke="rgba(242,240,235,0.14)" stroke-width="1.5"/>
+  
+      <circle cx="880" cy="210" r="110" fill="none" stroke="#8cb3d9" stroke-opacity="0.28" stroke-width="2"/>
+      <circle cx="880" cy="210" r="68" fill="none" stroke="#8ec4c0" stroke-opacity="0.4" stroke-dasharray="6 8" stroke-width="2"/>
+      <line x1="785" y1="150" x2="975" y2="270" stroke="#8cb3d9" stroke-opacity="0.4" stroke-width="1.5"/>
+      <line x1="785" y1="270" x2="975" y2="150" stroke="#8ec4c0" stroke-opacity="0.4" stroke-width="1.5"/>
+      <circle cx="785" cy="150" r="9" fill="#8cb3d9"/>
+      <circle cx="975" cy="270" r="9" fill="#8ec4c0"/>
+      <circle cx="785" cy="270" r="7" fill="#8ec4c0"/>
+      <circle cx="975" cy="150" r="7" fill="#8cb3d9"/>
+      <circle cx="880" cy="210" r="18" fill="#8cb3d9" opacity="0.88"/>
+    
+  <text x="72" y="112" fill="#8cb3d9" font-family="monospace" font-size="18" letter-spacing="4">MAJOR 02 · RESEARCH AI</text>
+  <text x="72" y="200" fill="#f2f0eb" font-family="sans-serif" font-weight="800" font-size="44">AI Research Assistant with …</text>
+  <text x="72" y="252" fill="#b8c2cc" font-family="sans-serif" font-size="21">BM25 multi-source evidence ranking, claim cross-checkin…</text>
+  <rect x="72" y="294" width="142" height="3" fill="#8cb3d9"/>
+  <text x="72" y="346" fill="rgba(242,240,235,0.58)" font-family="monospace" font-size="15" letter-spacing="3">BHOWMAVERSE · GAGAN SAI SARVA BHOWMA</text>
+</svg>

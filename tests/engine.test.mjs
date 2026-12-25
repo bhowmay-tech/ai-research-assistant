@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { synthesizeResearch } from '../src/engine.mjs';
+test('ranks retrieval sources highest and corroborates', () => { const r = synthesizeResearch('hybrid retrieval grounding citations'); assert.ok(r.relevantCount >= 2); assert.match(r.consensus, /Corroborated/); });

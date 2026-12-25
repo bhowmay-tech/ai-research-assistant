@@ -1,0 +1,35 @@
+:root{--bg:#06080c;--panel:#0d1118;--panel2:#121824;--line:rgba(242,240,235,0.12);--text:#f2f0eb;--muted:#9eaab8;--accent:#8cb3d9;--accent2:#8ec4c0;}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+body{background-image:radial-gradient(circle at 82% 8%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 40%),radial-gradient(circle at 10% 90%,color-mix(in srgb,var(--accent2) 10%,transparent),transparent 42%)}
+.shell{max-width:1180px;margin:0 auto;padding:28px 20px 48px}
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.eyebrow{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+h1{margin:6px 0 6px;font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:-.01em}
+.subtitle{margin:0;color:var(--muted);font-size:14px;max-width:680px;line-height:1.5}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,0.03);font-family:ui-monospace,monospace;font-size:11px;color:var(--accent2);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:linear-gradient(155deg,var(--panel),rgba(9,12,18,.88));border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h2{margin:0 0 12px;font-size:14px;font-family:ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+label{display:block;font-size:12px;color:var(--muted);margin:10px 0 5px;font-family:ui-monospace,monospace;letter-spacing:.08em}
+textarea,input,select{width:100%;background:#080b10;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:13.5px;outline:none}
+textarea:focus,input:focus,select:focus{border-color:var(--accent)}
+textarea{min-height:120px;resize:vertical;line-height:1.5}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+button{background:var(--accent);color:#090b10;border:0;border-radius:9px;padding:10px 16px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .15s,filter .15s}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+button.ghost{background:rgba(255,255,255,.04);color:var(--text);border:1px solid var(--line);font-weight:500}
+button.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.kpi{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi .val{font-size:22px;font-weight:800;color:var(--accent)}
+.kpi .lbl{font-size:11px;color:var(--muted);font-family:ui-monospace,monospace;margin-top:2px;letter-spacing:.08em;text-transform:uppercase}
+pre{background:#070a0f;border:1px solid var(--line);border-radius:10px;padding:12px;overflow:auto;font-size:12.5px;line-height:1.5;color:#dbe4ee;max-height:380px;margin:0;white-space:pre-wrap}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-family:ui-monospace,monospace;background:rgba(255,255,255,.05);border:1px solid var(--line);margin:2px 4px 2px 0}
+.bar-wrap{height:7px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden;margin-top:4px}
+.bar{height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:999px}
+.item{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.02);margin-bottom:8px}
+.err{color:#ff8f85;font-size:13px;margin-top:8px}
+canvas{width:100%;max-width:100%;background:#06080d;border:1px solid var(--line);border-radius:10px;display:block}
+.footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted);font-family:ui-monospace,monospace}
+@media(max-width:860px){.grid,.grid-3{grid-template-columns:1fr}}
